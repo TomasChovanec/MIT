@@ -75,5 +75,6 @@ To ```%d```je tzv. formátovací parametr, který funkci říká, aby číslo "v
 
 **4.** Zobrazte na prvním řádku číslo klávesy stisknuté na klávesnici, na druhém řádku zobrazujte celkový součet všech stisknutých kláves od startu programu.
 
+**5.** Naprogramujte Reakční test. Displej ukáže „Pripravit…“ a po náhodné době 1 až 5 s napíše „TED!“. Hráč co nejrychleji stiskne klávesu a displej ukáže reakční dobu v ms a nejlepší dosažený čas. Kdo stiskne předčasně, dostane „Podvod!“.
 
 ### [Zpět na obsah](README.md)

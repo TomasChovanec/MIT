@@ -24,6 +24,7 @@ Pokud máte dotaz k materiálům či výuce, kontaktujte mě prosím na mailu [t
 1. [Klávesnice](06_Klavesnice.md)
 1. [Multiplex sedmisegmentového displeje](07_Multiplex_sedmisegmentoveho_displeje.md)
 1. [LCD displej](12_LCD.md)
+1. [Ultrazvukový senzor vzdálenosti](18_Ultrasonic.md)
 1. [Časovač](08_Timer.md)
 1. [Časovač s přerušením](09_Timer_interrupt.md)
 1. [Multiplex displeje s přerušením](10_Display_interrupt.md)
@@ -32,7 +33,6 @@ Pokud máte dotaz k materiálům či výuce, kontaktujte mě prosím na mailu [t
 1. [UART](14_UART.md)
 1. [Maticový displej](16_Maticovy_displej.md)
 1. [RTC - modul reálného času](17_RTC.md)
-1. [Ultrazvukový senzor vzdálenosti](18_Ultrasonic.md)
 1. [Stopky](19_Stopky.md)
 
 

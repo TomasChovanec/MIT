@@ -26,7 +26,7 @@ Kromě +5V napájení a GND musíme čidlo připojit ke dvěma libovolným pinů
 
 **2.** Napište program, který jednou za sekundu vygeneruje 10us pulz na pin Trig. Jak manipulovat s jednotlivými bity portu najdete [zde]. Pro časování použijte funkci ```_delay_us();``` (https://tomaschovanec.github.io/MIT/03_Bitove_operace.html#negace-jednotliv%C3%BDch-bit%C5%AF-toggle-bit). Ověřte logickým analyzerem, jak vypadají průběhy na pinu Trig a pinu Echo. 
 
-**3.** Potřebujeme měřit čas, po který je pin Echo v log. 1, tedy čas od vyslání ultrazvukové vlny do návratu jejího odrazu. Použijte funkci ```_delay_us();``` Ošetřete, aby se program nezasekl, když se Echo do 30 ms nevrátí do log. 0.
+**3.** Potřebujeme měřit čas, po který je pin Echo v log. 1, tedy čas od vyslání ultrazvukové vlny do návratu jejího odrazu. Použijte funkci ```_delay_us();``` 
 
 **4.** Přidejte navíc [LCD displej](https://tomaschovanec.github.io/MIT/12_LCD.html) a zobrazujte na něm délku pulzu na Echo pinu v us.
 

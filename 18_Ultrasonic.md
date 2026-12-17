@@ -28,7 +28,7 @@ Kromě +5V napájení a GND musíme čidlo připojit ke dvěma libovolným pinů
 
 **3.** Potřebujeme měřit čas, po který je pin Echo v log. 1, tedy čas od vyslání ultrazvukové vlny do návratu jejího odrazu. Použijte funkci ```_delay_us();``` Ošetřete, aby se program nezasekl, když se Echo do 30 ms nevrátí do log. 0.
 
-**4.** Přidejte navíc [LCD displej](https://tomaschovanec.github.io/MIT/12_LCD.html) a zobrazujte na něm délku pulzu na Echo pinu.
+**4.** Přidejte navíc [LCD displej](https://tomaschovanec.github.io/MIT/12_LCD.html) a zobrazujte na něm délku pulzu na Echo pinu v us.
 
 **5.** Naměřenou hodnotu na displeji zobrazujte v milimetrech. Pozor, pokud pro výpočet používáte desetinná čísla (např. násobíte 0.34) tak překladač automaticky číslo přetypuje na typ s desetinnou čárkou (float nebo double). Pokud chceme výsledek zobrazit na LCD displeji pomocí formátovacího znaku ```%d```, musíme číslo přetypovat na integer např: ```int vysledek = (int)(delka*0.34)```.
 
